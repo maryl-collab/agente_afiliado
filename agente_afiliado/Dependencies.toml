@@ -312,6 +312,10 @@ dependencies = [
 	{org = "ballerina", name = "url"},
 	{org = "ballerina", name = "uuid"}
 ]
+modules = [
+	{org = "ballerina", packageName = "mcp", moduleName = "mcp"},
+	{org = "ballerina", packageName = "mcp", moduleName = "mcp.v2"}
+]
 
 [[package]]
 org = "ballerina"
@@ -503,6 +507,7 @@ version = "0.1.0"
 dependencies = [
 	{org = "ballerina", name = "ai"},
 	{org = "ballerina", name = "http"},
+	{org = "ballerina", name = "mcp"},
 	{org = "ballerinax", name = "ai.openai"},
 	{org = "ballerinax", name = "amp"}
 ]
